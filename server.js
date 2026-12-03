@@ -44,6 +44,7 @@ createServer(async (request, response) => {
     response.end(JSON.stringify({ error: error.status ? error.message : timedOut ? 'Veri kaynağı zamanında yanıt vermedi. Biraz sonra tekrar dene.' : 'Veri işlenirken bir hata oluştu.' }));
     if (!error.status) console.error(error);
   }
-}).listen(Number(process.env.PORT || 3000), '127.0.0.1', function () {
-  console.log(`Mizân hazır: http://127.0.0.1:${this.address().port}`);
+// Local runs stay private to this computer; a host such as Render sets HOST=0.0.0.0.
+}).listen(Number(process.env.PORT || 3000), process.env.HOST || '127.0.0.1', function () {
+  console.log(`Mizân hazır: http://${process.env.HOST || '127.0.0.1'}:${this.address().port}`);
 });

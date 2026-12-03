@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: mizan
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATACEDAR_API_KEY
+        sync: false
