@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0E1726">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>Mizân · BIST Hisse Araştırma</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./charts.js" defer></script>
+  <script src="./transport.js" defer></script>
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="home-button" aria-label="Mizân ana sayfa"><img class="brand-icon" src="./logo.svg" alt="" width="32" height="32"></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="home">
+      <h1 class="wordmark home-wordmark" aria-label="Mizân"><span aria-hidden="true">Miz<span class="hat-a">a<svg viewBox="0 0 20 7" focusable="false"><path d="M1.6 6 10 1.2 18.4 6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>n</span></h1>
+      <div class="search-area">
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Hisse kodu veya şirket adı" aria-label="Hisse kodu veya şirket adı" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="search-results">
+        </label>
+        <p id="search-status" class="muted" aria-live="polite"></p>
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <section class="home-block" aria-labelledby="watch-heading">
+        <h2 id="watch-heading">Takip listen</h2>
+        <div id="watch-list" class="watch-list"></div>
+        <div id="watch-empty" class="watch-empty">
+          <p class="muted">Şu anda takip listen boş.</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="stock-page" hidden>
+      <div class="stock-head">
+        <button class="icon-button back-button" id="back-button" aria-label="Geri">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <h1 id="stock-code"></h1>
+        <button class="icon-button watch-toggle" id="watch-toggle" aria-pressed="false" aria-label="Takip listesine ekle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6-4.4-4.2 6-.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <p id="stock-name" class="stock-name"></p>
+      <div class="price-line"><strong id="price">—</strong><span id="change"></span><span id="price-label" class="muted"></span></div>
+      <p id="price-status" class="muted" aria-live="polite"></p>
+      <div class="chart-wrap"><div id="chart" aria-label="Fiyat grafiği" hidden></div><div id="chart-tip" role="presentation" hidden></div></div>
+      <div class="chart-controls">
+        <div id="chart-ranges" class="segments" aria-label="Grafik zaman aralığı"></div>
+        <button id="chart-type" class="icon-button chart-type" aria-label="Mum grafiğine geç" hidden></button>
+        <div id="chart-basis" class="segments" role="group" aria-label="Fiyat serisi">
+          <button id="chart-basis-adjusted" type="button" aria-pressed="true">Düzeltilmiş</button>
+          <button id="chart-basis-raw" type="button" aria-pressed="false">Ham</button>
+        </div>
+      </div>
+      <p id="price-meta" class="muted"></p>
+      <p id="price-coverage" class="muted" hidden></p>
+      <p id="chart-point" class="muted" hidden></p>
+
+      <div class="tabs" id="stock-tabs" role="tablist" aria-label="Hisse bölümleri">
+        <button type="button" role="tab" id="tab-btn-summary" data-tab="summary" aria-controls="tab-summary" aria-selected="true">Özet</button>
+        <button type="button" role="tab" id="tab-btn-fundamentals" data-tab="fundamentals" aria-controls="tab-fundamentals" aria-selected="false" tabindex="-1">Temel</button>
+        <button type="button" role="tab" id="tab-btn-technical" data-tab="technical" aria-controls="tab-technical" aria-selected="false" tabindex="-1">Teknik</button>
+        <button type="button" role="tab" id="tab-btn-news" data-tab="news" aria-controls="tab-news" aria-selected="false" tabindex="-1">Haber</button>
+        <button type="button" role="tab" id="tab-btn-kap" data-tab="kap" aria-controls="tab-kap" aria-selected="false" tabindex="-1">KAP</button>
+      </div>
+
+      <section id="tab-summary" class="card tab-panel" role="tabpanel" aria-labelledby="tab-btn-summary">
+        <h2>Özet</h2>
+        <div id="summary-grid" class="summary-grid"></div>
+        <div class="range52" id="range52"></div>
+        <h3>Son haberler</h3>
+        <p id="summary-news-status" class="muted"></p>
+        <div id="summary-news" class="item-list"></div>
+      </section>
+      <section id="tab-fundamentals" class="card tab-panel" role="tabpanel" aria-labelledby="tab-btn-fundamentals" hidden>
+        <h2>Temel göstergeler</h2>
+        <section class="market-multiples" aria-labelledby="multiples-heading">
+          <h3 id="multiples-heading">Güncel piyasa çarpanları</h3>
+          <div id="multiples-grid" class="summary-grid"></div>
+          <p id="multiples-status" class="muted" aria-live="polite"></p>
+          <p id="multiples-summary" class="muted"></p>
+          <details id="multiples-sources" class="muted" hidden><summary>Hesaplama ayrıntısı</summary><p id="multiples-detail"></p></details>
+        </section>
+        <label class="select-label" for="financial-period">Rapor dönemi</label>
+        <select id="financial-period" disabled></select>
+        <p id="financial-status" class="muted" aria-live="polite"></p>
+        <div id="financial-summary" class="summary-grid"></div>
+        <button id="financial-more" class="text-button" hidden>Tüm tabloları gör →</button>
+      </section>
+      <section id="tab-technical" class="card tab-panel" role="tabpanel" aria-labelledby="tab-btn-technical" hidden>
+        <h2>Teknik analiz</h2>
+        <p id="technical-status" class="muted">Göstergeler günlük fiyat geçmişinden hesaplanır.</p>
+        <div id="technical-summary" class="summary-grid"></div>
+      </section>
+      <section id="tab-news" class="card tab-panel" role="tabpanel" aria-labelledby="tab-btn-news" hidden>
+        <h2>Şirket haberleri</h2>
+        <p id="news-status" class="muted" aria-live="polite"></p>
+        <div id="news-list" class="item-list"></div>
+      </section>
+      <section id="tab-kap" class="card tab-panel" role="tabpanel" aria-labelledby="tab-btn-kap" hidden>
+        <h2>KAP Haberleri</h2>
+        <div id="kap-ranges" class="segments" aria-label="KAP zaman aralığı"></div>
+        <form id="custom-range" hidden>
+          <label>Başlangıç<input id="date-from" type="date" required></label>
+          <label>Bitiş<input id="date-to" type="date" required></label>
+          <button class="primary-button" type="submit">Uygula</button>
+        </form>
+        <p id="kap-status" class="muted" aria-live="polite"></p>
+        <div id="kap-list" class="item-list"></div>
+        <button id="kap-more" class="text-button" hidden>Daha eski bildirimler</button>
+      </section>
+    </section>
+  </main>
+  <dialog id="detail-dialog">
+    <div class="dialog-body">
+      <header><h2 id="dialog-title"></h2><button id="close-dialog" class="icon-button" aria-label="Kapat">×</button></header>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>

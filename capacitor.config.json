@@ -1,0 +1,9 @@
+{
+  "appId": "com.launchpad.bist",
+  "appName": "Mizân",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0E1726",
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}

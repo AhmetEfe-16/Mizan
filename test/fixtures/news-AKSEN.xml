@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>Aksa Enerji kurgu tesisinde kapasite planını yeniledi - Kurgu Yayın 01</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-01</link>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin01.example">Kurgu Yayın 01</source>
+    </item>
+<item>
+      <title>Aksa Enerji örnek dönemde net kâr açıkladı - Kurgu Yayın 02</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-02</link>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin02.example">Kurgu Yayın 02</source>
+    </item>
+<item>
+      <title>Borsada örnek şirketlerin yatırım gündemi - Kurgu Yayın 03</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-03</link>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin03.example">Kurgu Yayın 03</source>
+    </item>
+<item>
+      <title>Kurgu piyasada haftalık endeks değerlendirmesi - Kurgu Yayın 04</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-04</link>
+      <pubDate>Sat, 21 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin04.example">Kurgu Yayın 04</source>
+    </item>
+<item>
+      <title>Aksa Enerji kurgusal dönemin gelir hedefini paylaştı - Kurgu Yayın 05</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-05</link>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin05.example">Kurgu Yayın 05</source>
+    </item>
+<item>
+      <title>AKSEN örnek finansal rapor yayımladı - Kurgu Yayın 06</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-06</link>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin06.example">Kurgu Yayın 06</source>
+    </item>
+<item>
+      <title>KAP *** AKSEN *** Kurgu özel durum bildirimi - Kurgu Yayın 07</title>
+      <link>https://news.google.com/rss/articles/FICTION-AKSEN-07</link>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin07.example">Kurgu Yayın 07</source>
+    </item>
+</channel></rss>

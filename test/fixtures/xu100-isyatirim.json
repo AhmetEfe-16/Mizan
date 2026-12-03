@@ -1,0 +1,56 @@
+{
+  "captured": "2026-12-03",
+  "endpoint": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil",
+  "note": "Fictional index values and stock prices for offline parsing tests.",
+  "responses": [
+    {
+      "query": {
+        "hisse": "THYAO",
+        "startdate": "02-12-2026",
+        "enddate": "02-12-2026"
+      },
+      "ok": true,
+      "value": [
+        {
+          "HGDG_HS_KODU": "THYAO",
+          "HGDG_TARIH": "02-12-2026",
+          "HGDG_KAPANIS": 24.5,
+          "END_ENDEKS_KODU": "01",
+          "END_TARIH": 1796158800000,
+          "END_SEANS": 2,
+          "END_DEGER": 5000,
+          "ENDEKS_BAZLI_FIYAT": 0.0049
+        }
+      ]
+    },
+    {
+      "query": {
+        "hisse": "THYAO",
+        "startdate": "01-12-2026",
+        "enddate": "01-12-2026"
+      },
+      "ok": true,
+      "value": [
+        {
+          "HGDG_HS_KODU": "THYAO",
+          "HGDG_TARIH": "01-12-2026",
+          "HGDG_KAPANIS": 25,
+          "END_ENDEKS_KODU": "01",
+          "END_TARIH": 1796072400000,
+          "END_SEANS": 2,
+          "END_DEGER": 5050,
+          "ENDEKS_BAZLI_FIYAT": 0.00495
+        }
+      ]
+    }
+  ],
+  "xu100_direct_query": {
+    "query": {
+      "hisse": "XU100",
+      "startdate": "02-12-2026",
+      "enddate": "02-12-2026"
+    },
+    "ok": true,
+    "value": []
+  }
+}

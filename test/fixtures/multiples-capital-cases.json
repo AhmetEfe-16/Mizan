@@ -1,0 +1,50 @@
+{
+  "ENKAI": {
+    "note": "Geri alınmış payların mutabakat testi için tamamen uydurma fiyat ve sermaye tutarları.",
+    "price": {
+      "date": "2026-12-02",
+      "close": 24,
+      "sourceId": "bist-official-daily-bulletin"
+    },
+    "kapShares": 100400000,
+    "treasuryValue": -9000000,
+    "marketCheck": {
+      "date": "2026-12-02",
+      "shares": 100000000,
+      "marketCap": 2400000000,
+      "close": 24
+    }
+  },
+  "TUPRS": {
+    "note": "Yuvarlama toleransı testi için tamamen uydurma fiyat ve sermaye tutarları.",
+    "price": {
+      "date": "2026-12-02",
+      "close": 17.5,
+      "sourceId": "bist-official-daily-bulletin"
+    },
+    "kapShares": 80000000,
+    "marketCheck": {
+      "date": "2026-12-02",
+      "shares": 79999990,
+      "marketCap": 1399999825,
+      "close": 17.5
+    }
+  },
+  "ENKAI_STALE": {
+    "note": "Önceki günün pay sayısıyla mutabakat testi için tamamen uydurma fiyat ve sermaye tutarları.",
+    "price": {
+      "date": "2026-12-03",
+      "close": 23,
+      "sourceId": "bist-official-daily-bulletin"
+    },
+    "kapShares": 100400000,
+    "treasuryValue": -9000000,
+    "marketCheck": {
+      "date": "2026-12-02",
+      "shares": 100000000,
+      "marketCap": 2400000000,
+      "close": 24,
+      "factor": 1
+    }
+  }
+}

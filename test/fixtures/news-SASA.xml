@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>SASA örnek borçlanma planını sundu - Kurgu Yayın 03</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-01</link>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin03.example">Kurgu Yayın 03</source>
+    </item>
+<item>
+      <title>SASA kurgu piyasada düşüş yaşadı - Kurgu Yayın 20</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-02</link>
+      <pubDate>Wed, 02 Dec 2026 16:55:57 GMT</pubDate>
+      <source url="https://yayin20.example">Kurgu Yayın 20</source>
+    </item>
+<item>
+      <title>Kurgu hisse değerlendirmesi: SASA ve TUPRS - Kurgu Yayın 14</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-03</link>
+      <pubDate>Sat, 21 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin14.example">Kurgu Yayın 14</source>
+    </item>
+<item>
+      <title>SASA kurgusal dönemde zarar açıkladı - Kurgu Yayın 21</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-04</link>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin21.example">Kurgu Yayın 21</source>
+    </item>
+<item>
+      <title>Sasa Polyester örnek zarar raporunu duyurdu - Kurgu Yayın 06</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-05</link>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin06.example">Kurgu Yayın 06</source>
+    </item>
+<item>
+      <title>Sasa adlı kurgu sanatçı örnek konser veriyor - Kurgu Yayın 22</title>
+      <link>https://news.google.com/rss/articles/FICTION-SASA-06</link>
+      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin22.example">Kurgu Yayın 22</source>
+    </item>
+</channel></rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>Garanti Bankası kurgu promosyon paketini tanıttı - Kurgu Yayın 13</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-01</link>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin13.example">Kurgu Yayın 13</source>
+    </item>
+<item>
+      <title>Garanti Bankası örnek hediye kampanyasını duyurdu - Kurgu Yayın 02</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-02</link>
+      <pubDate>Sat, 21 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin02.example">Kurgu Yayın 02</source>
+    </item>
+<item>
+      <title>GARAN kurgu hisse geri alımını açıkladı - Kurgu Yayın 03</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-03</link>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin03.example">Kurgu Yayın 03</source>
+    </item>
+<item>
+      <title>Garanti BBVA örnek büyüme senaryosunu güncelledi - Kurgu Yayın 14</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-04</link>
+      <pubDate>Tue, 01 Dec 2026 23:43:00 GMT</pubDate>
+      <source url="https://yayin14.example">Kurgu Yayın 14</source>
+    </item>
+<item>
+      <title>Garanti BBVA kurgusal tahvil ihracını duyurdu - Kurgu Yayın 11</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-05</link>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin11.example">Kurgu Yayın 11</source>
+    </item>
+<item>
+      <title>GARAN - KAP Haberleri - örnek bildirim - Kurgu Yayın 15</title>
+      <link>https://news.google.com/rss/articles/FICTION-GARAN-06</link>
+      <pubDate>Tue, 01 Dec 2026 21:52:07 GMT</pubDate>
+      <source url="https://yayin15.example">Kurgu Yayın 15</source>
+    </item>
+</channel></rss>

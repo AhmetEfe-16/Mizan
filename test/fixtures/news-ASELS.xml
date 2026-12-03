@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>ASELSAN kurgu kuruluşuyla sözleşme imzaladı - Kurgu Yayın 08</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-01</link>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin08.example">Kurgu Yayın 08</source>
+    </item>
+<item>
+      <title>ASELSAN örnek temettü takvimini duyurdu - Kurgu Yayın 03</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-02</link>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin03.example">Kurgu Yayın 03</source>
+    </item>
+<item>
+      <title>ASELSAN kurgu pazara ihracat hazırlıyor - Kurgu Yayın 09</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-03</link>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin09.example">Kurgu Yayın 09</source>
+    </item>
+<item>
+      <title>ASELSAN için kurgusal temettü duyurusu - Kurgu Yayın 10</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-04</link>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin10.example">Kurgu Yayın 10</source>
+    </item>
+<item>
+      <title>Aselsan örnek pay geri alımını bildirdi - Kurgu Yayın 11</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-05</link>
+      <pubDate>Tue, 24 Nov 2026 08:28:15 GMT</pubDate>
+      <source url="https://yayin11.example">Kurgu Yayın 11</source>
+    </item>
+<item>
+      <title>ASELSAN kurgu sistemleri için iş birliğine imza attı - Kurgu Yayın 12</title>
+      <link>https://news.google.com/rss/articles/FICTION-ASELS-06</link>
+      <pubDate>Tue, 01 Dec 2026 16:01:48 GMT</pubDate>
+      <source url="https://yayin12.example">Kurgu Yayın 12</source>
+    </item>
+</channel></rss>

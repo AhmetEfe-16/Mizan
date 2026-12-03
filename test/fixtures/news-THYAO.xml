@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>THY örnek indirim kampanyasını tanıttı - Kurgu Yayın 23</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-01</link>
+      <pubDate>Fri, 27 Nov 2026 07:36:00 GMT</pubDate>
+      <source url="https://yayin23.example">Kurgu Yayın 23</source>
+    </item>
+<item>
+      <title>THY kurgu havacılık ödülünü aldı - Kurgu Yayın 01</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-02</link>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin01.example">Kurgu Yayın 01</source>
+    </item>
+<item>
+      <title>THY örnek sıralamada yer aldı - Kurgu Yayın 24</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-03</link>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin24.example">Kurgu Yayın 24</source>
+    </item>
+<item>
+      <title>THY kurgu iştiraki için yolcu hedefini yeniledi - Kurgu Yayın 08</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-04</link>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin08.example">Kurgu Yayın 08</source>
+    </item>
+<item>
+      <title>THY Genel Müdürü kurgu stratejisini anlattı - Kurgu Yayın 15</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-05</link>
+      <pubDate>Mon, 30 Nov 2026 14:05:21 GMT</pubDate>
+      <source url="https://yayin15.example">Kurgu Yayın 15</source>
+    </item>
+<item>
+      <title>THY örnek uçuş kampanyasını duyurdu - Kurgu Yayın 14</title>
+      <link>https://news.google.com/rss/articles/FICTION-THYAO-06</link>
+      <pubDate>Fri, 27 Nov 2026 08:20:46 GMT</pubDate>
+      <source url="https://yayin14.example">Kurgu Yayın 14</source>
+    </item>
+</channel></rss>

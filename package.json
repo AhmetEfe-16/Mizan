@@ -1,0 +1,26 @@
+{
+  "name": "launchpad",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "android:sync": "node --env-file-if-exists=.env prepare-android.js && cap sync android",
+    "android:open": "cap open android",
+    "scan:multiples": "node scripts/scan-multiples.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "cheerio": "^1.1.2",
+    "fflate": "^0.8.3",
+    "lightweight-charts": "5.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>Türk Telekom kurgu Eurobond geri alımını tamamladı - Kurgu Yayın 03</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-01</link>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://yayin03.example">Kurgu Yayın 03</source>
+    </item>
+<item>
+      <title>THY kurgu iştiraki örnek yolcu hedefini aştı - Kurgu Yayın 14</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-02</link>
+      <pubDate>Wed, 02 Dec 2026 09:10:00 GMT</pubDate>
+      <source url="https://yayin14.example">Kurgu Yayın 14</source>
+    </item>
+<item>
+      <title>THY yönetimi kurgu yatırımların takvimini yeniledi - Kurgu Yayın 27</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-03</link>
+      <pubDate>Wed, 02 Dec 2026 09:20:00 GMT</pubDate>
+      <source url="https://yayin15.example">Kurgu Yayın 27</source>
+    </item>
+<item>
+      <title>Aselsan örnek ihracat sözleşmesini duyurdu - Kurgu Yayın 08</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-04</link>
+      <pubDate>Wed, 02 Dec 2026 09:30:00 GMT</pubDate>
+      <source url="https://yayin08.example">Kurgu Yayın 08</source>
+    </item>
+<item>
+      <title>BIM örnek çeyrekte kâr açıkladı - Kurgu Yayın 26</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-05</link>
+      <pubDate>Wed, 02 Dec 2026 09:40:00 GMT</pubDate>
+      <source url="https://yayin05.example">Kurgu Yayın 26</source>
+    </item>
+<item>
+      <title>Koç Holding kurgu hisse değerlendirmesinde yükseldi - Kurgu Yayın 11</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-06</link>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+      <source url="https://yayin11.example">Kurgu Yayın 11</source>
+    </item>
+<item>
+      <title>Örnek hisse alım listesi: TUPRS, THYAO, ASELS - Kurgu Yayın 26</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-07</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://yayin05.example">Kurgu Yayın 26</source>
+    </item>
+<item>
+      <title>Türk Telekom kurgu kahve konserleri düzenliyor - Kurgu Yayın 25</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-08</link>
+      <pubDate>Wed, 02 Dec 2026 10:10:00 GMT</pubDate>
+      <source url="https://yayin25.example">Kurgu Yayın 25</source>
+    </item>
+<item>
+      <title>Türk Telekom örnek gün için hediye paketini duyurdu - Kurgu Yayın 28</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-09</link>
+      <pubDate>Wed, 02 Dec 2026 10:20:00 GMT</pubDate>
+      <source url="https://yayin26.example">Kurgu Yayın 28</source>
+    </item>
+<item>
+      <title>Aselsan, THY, Astor: örnek indirim fırsatı sona eriyor - Kurgu Yayın 02</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-10</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 GMT</pubDate>
+      <source url="https://yayin02.example">Kurgu Yayın 02</source>
+    </item>
+<item>
+      <title>Türk Telekom kurgu sınıfta teknoloji tanıttı - Kurgu Yayın 12</title>
+      <link>https://news.google.com/rss/articles/FICTION-COMPANY-RULE-11</link>
+      <pubDate>Wed, 02 Dec 2026 10:40:00 GMT</pubDate>
+      <source url="https://yayin27.example">Kurgu Yayın 12</source>
+    </item>
+</channel></rss>

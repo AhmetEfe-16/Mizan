@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Entirely fictional test data; dates and topic relationships exercise filtering. -->
+<rss version="2.0"><channel>
+<item>
+      <title>Meysu Gıda örnek geri alımını duyurdu - Kurgu Yayın 16</title>
+      <link>https://news.google.com/rss/articles/FICTION-MEYSU-01</link>
+      <pubDate>Tue, 01 Dec 2026 07:05:07 GMT</pubDate>
+      <source url="https://yayin16.example">Kurgu Yayın 16</source>
+    </item>
+<item>
+      <title>MEYSU kurgu yatırım planını açıkladı - Kurgu Yayın 17</title>
+      <link>https://news.google.com/rss/articles/FICTION-MEYSU-02</link>
+      <pubDate>Mon, 30 Nov 2026 11:08:00 GMT</pubDate>
+      <source url="https://yayin17.example">Kurgu Yayın 17</source>
+    </item>
+<item>
+      <title>KAP *** MEYSU *** Kurgu devre kesici bildirimi - Kurgu Yayın 07</title>
+      <link>https://news.google.com/rss/articles/FICTION-MEYSU-03</link>
+      <pubDate>Mon, 23 Nov 2026 12:13:00 GMT</pubDate>
+      <source url="https://yayin07.example">Kurgu Yayın 07</source>
+    </item>
+<item>
+      <title>Kurgu İçecek örnek kâr raporunu paylaştı - Kurgu Yayın 18</title>
+      <link>https://news.google.com/rss/articles/FICTION-MEYSU-04</link>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://yayin18.example">Kurgu Yayın 18</source>
+    </item>
+<item>
+      <title>Kurgu işletmesinde örnek alımlar sürüyor - Kurgu Yayın 19</title>
+      <link>https://news.google.com/rss/articles/FICTION-MEYSU-05</link>
+      <pubDate>Mon, 30 Nov 2026 11:03:15 GMT</pubDate>
+      <source url="https://yayin19.example">Kurgu Yayın 19</source>
+    </item>
+</channel></rss>

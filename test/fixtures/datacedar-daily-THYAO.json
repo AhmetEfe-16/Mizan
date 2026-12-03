@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "adjustment": "raw",
+      "close": 24,
+      "exchange_date": "2026-11-30",
+      "feed": "datacedar_aggregate",
+      "high": 24.5,
+      "known_at_ms": "1795987200000",
+      "low": 23.5,
+      "methodology": "intl_multi_source_consensus_5bps_v1",
+      "open": 23.75,
+      "providers": [
+        "Synthetic Provider 1",
+        "Synthetic Provider 2",
+        "Synthetic Provider 3"
+      ],
+      "source": "datacedar_aggregate",
+      "symbol": "BIST:THYAO",
+      "timeframe": "1Day",
+      "trade_count": null,
+      "ts_ms": "1795986000000",
+      "volume": "120000",
+      "vwap": null
+    },
+    {
+      "adjustment": "raw",
+      "close": 24.25,
+      "exchange_date": "2026-12-01",
+      "feed": "datacedar_aggregate",
+      "high": 24.75,
+      "known_at_ms": "1796073600000",
+      "low": 23.75,
+      "methodology": "intl_multi_source_consensus_5bps_v1",
+      "open": 24,
+      "providers": [
+        "Synthetic Provider 1",
+        "Synthetic Provider 2",
+        "Synthetic Provider 3"
+      ],
+      "source": "datacedar_aggregate",
+      "symbol": "BIST:THYAO",
+      "timeframe": "1Day",
+      "trade_count": null,
+      "ts_ms": "1796072400000",
+      "volume": "120100",
+      "vwap": null
+    },
+    {
+      "adjustment": "raw",
+      "close": 24.5,
+      "exchange_date": "2026-12-02",
+      "feed": "datacedar_aggregate",
+      "high": 25,
+      "known_at_ms": "1796160000000",
+      "low": 24,
+      "methodology": "intl_multi_source_hlc_consensus_5bps_v1",
+      "open": 24.25,
+      "providers": [
+        "Synthetic Provider 1",
+        "Synthetic Provider 2",
+        "Synthetic Provider 3"
+      ],
+      "source": "datacedar_aggregate",
+      "symbol": "BIST:THYAO",
+      "timeframe": "1Day",
+      "trade_count": null,
+      "ts_ms": "1796158800000",
+      "volume": "120200",
+      "vwap": null
+    }
+  ]
+}
